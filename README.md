@@ -1,16 +1,103 @@
-# React + Vite
+# 🌤️ Weather App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple weather application built using **React.js** that displays the current weather information for a searched city.
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+* 🔍 Search weather by city name
+* 🌡️ Displays current temperature
+* 📉 Displays minimum temperature
+* 📈 Displays maximum temperature
+* 💧 Displays humidity
+* ☁️ Displays current weather condition
+* ⚛️ Built using React components and `useState`
+* 🔐 API key stored using environment variables
 
-## React Compiler
+## 🛠️ Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* React.js
+* JavaScript
+* HTML
+* CSS
+* Material UI
+* OpenWeather API
+* Vite
 
-## Expanding the ESLint configuration
+## 📂 Project Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```text
+src/
+├── assets/
+├── App.jsx
+├── WeatherApp.jsx
+├── SearchBox.jsx
+├── InfoBox.jsx
+├── SearchBox.css
+├── InfoBox.css
+├── App.css
+└── main.jsx
+```
+
+## ⚙️ Setup and Installation
+
+Clone the repository:
+
+```bash
+git clone <your-github-repository-url>
+```
+
+Navigate to the project:
+
+```bash
+cd <project-folder>
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Create a `.env` file in the project root:
+
+```env
+VITE_WEATHER_API_KEY=your_api_key_here
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+The application will be available on the local Vite development server.
+
+## 🔑 Environment Variables
+
+The API key is stored in a `.env` file and is excluded from Git using `.gitignore`.
+
+```env
+VITE_WEATHER_API_KEY=your_api_key_here
+```
+
+**Do not upload your actual API key to GitHub.**
+
+## 📸 Application
+
+The application allows users to search for a city and view its current weather information.
+
+## 📌 Future Improvements
+
+* Add a 5-day weather forecast
+* Add weather icons
+* Add current location detection
+* Add temperature unit conversion
+* Improve responsive design
+* Add loading and error states
+
+## 👨‍💻 Author
+
+**Likhith Gowda**
+
+Built as a React.js learning project.
+
